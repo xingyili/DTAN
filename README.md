@@ -218,3 +218,68 @@ python main.py
 
 Output results can be merged with HI distances for downstream antigenic mapping.
 
+
+## Training Data
+
+For each of H1, H3, and H5, prepare two CSV files for `--seq_path` and `--anti_path`:
+
+- HA1 sequence table: `index,name,year,seq`
+- HI-derived antigen–antiserum table: `at_index,sr_index,at_year,sr_year,NHT_distance,NHT_class`
+
+The processed HA1 and HI tables are not redistributed in this repository. Researchers can obtain the source data subject to the respective access and redistribution conditions:
+
+- GISAID: https://gisaid.org/
+- WIC annual and interim reports: https://www.crick.ac.uk/research/platforms-and-facilities/worldwide-influenza-centre/annual-and-interim-reports
+
+## Trained Models
+
+For each subtype (H1, H3, and H5), we provide the trained DTAN model from the first fold of the first cross-validation repeat (`cv0_fold0`), together with the corresponding fitted antigen and antiserum one-hot encoders.
+
+The files are organized as follows:
+
+- `saved_models/<subtype>/<subtype>.pt`
+- `saved_models/<subtype>/<subtype>_at_ohe.joblib`
+- `saved_models/<subtype>/<subtype>_sr_ohe.joblib`
+
+## Retrospective Time-Split Evaluation
+
+Run `backtest_timesplit.py` for the H1 and H3 retrospective evaluations. It uses historical antigen–antiserum pairs for training and validation, and evaluates each subsequent time window separately.
+
+
+```bash
+python backtest_timesplit.py --subtype H1
+python backtest_timesplit.py --subtype H3
+```
+
+Use `--help` to view optional arguments.
+
+
+## Racmacs Analysis
+
+The Racmacs antigenic cartography analysis is available in the Antigenic Map module of FluNexus:
+
+https://flunexus.com/
+
+For data input and map settings, see the online tutorial: https://flunexus.com/tutorial.html
+
+## Vaccine Strain Coverage Analysis
+
+Run `coverage_analysis.py` for the retrospective coverage analysis (H1: 2019_NH; H3: 2014_NH). It compares the candidates selected by DTAN and the historical WHO recommendation in the target season.
+
+Required inputs:
+
+- HA1 and HI-derived NHT tables, aligned HA1 FASTA files and collection-date metadata
+- historical WHO vaccine strain records
+
+
+```bash
+python coverage_analysis.py \
+  --subtype H1 \
+  --seasons 2019_NH \
+  --selection-checkpoint path/to/selection.pt \
+  --evaluator-checkpoint path/to/evaluator.pt
+```
+
+For H3, set `--subtype H3` and `--seasons 2014_NH` with the corresponding checkpoints.
+
+Use `--help` to view optional arguments.

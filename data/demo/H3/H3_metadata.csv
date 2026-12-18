@@ -1,0 +1,22 @@
+header,Clade,Location,Collection_Date,Passage_History
+A/Abidjan/456/2021|MDCK3/SIAT1,3C.2a1b.1a,Europe / France,2021-07-07,MDCK3/SIAT1
+A/Bangladesh/4005/2020|SIAT1,3C.2a1b.2a.2,Asia / Bangladesh,2020-10-04,S2
+A/Cambodia/e0826360/2020|SIAT2,3C.2a1b.2a.1a,Asia / Cambodia / Battambang,2020-07-16,SIAT2
+A/Denmark/3264/2019|Original,3C.2a1b.1a,Europe / Denmark,2019-10-25,SIAT3/SIAT1
+A/England/538/2018|original,3C.3a,Europe / United Kingdom,2018-02-26,MDCK1/SIAT1
+A/HongKong/2671/2019|MDCK1-ori,3C.2a1b.1b,Asia / Hong Kong (SAR),2019-06-17,C1S2
+A/HongKong/5738/2014|E5/E2,3C.2a,Asia / Hong Kong (SAR),2014,C1/C2/SIAT2/C2
+A/Kansas/14/2017|Original,3C.3a1,North America / United States / Kansas,2017-12-14,Original
+A/Singapore/INFIMH-16-0019/2016|clinicalspecimen,3C.2a1,Asia / Singapore,2016-06-14,E6
+A/AbuDhabi/240/2018|Original,3C.2a1b.1,Asia / United Arab Emirates,2018-01-01,S1
+A/Bretagne/1413/2017|MDCK2/SIAT2,3C.2a2,Europe / France,2017-10-09,MDCK2/SIAT2
+A/LaRioja/2202/2018|MDCK,3C.2a1b.1,Europe / Spain,2018-04-02,SIAT1/SIAT1
+A/Netherlands/10260/2018|Original,3C.2a1b.1,Europe / Netherlands,2018-02-15,E4/E2
+A/Norway/3275/2018|SIAT1,3C.2a1b.2,Europe / Norway,2018-10-04,S2
+A/Switzerland/8060/2017|SIAT1,3C.2a2,Europe / Switzerland,2018,S2
+A/Acores/SU43/2012|SIAT1,unassigned,Europe / Portugal,2012-11-06,NVD2/E5
+A/Berlin/93/2011|NC3E3/E2,3C,Europe / Germany,2011-07-03,NC3E3/E2
+A/Hawaii/22/2012|E4/E1,3C,North America / United States / Hawaii,2012-07-09,E4
+A/Iowa/19/2010 | C2,unassigned,North America / United States / Iowa,2010-12-30,C2
+A/Perth/16/2009 | MDCKX,unassigned,Oceania / Australia / Western Australia,2009-04-07,E3
+A/Stockholm/18/2011|MDCK2/MDCK1,unassigned,Europe / Sweden,2011-03-28,MDCK2/MDCK1
